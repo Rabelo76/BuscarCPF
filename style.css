@@ -1,0 +1,67 @@
+body {
+    background-color: #000; /* fundo preto */
+    color: #fff;            /* texto branco */
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+  }
+  
+  /* Header e menu */
+  header {
+    background-color: #001f3f; /* azul escuro */
+    padding: 15px;
+  }
+  
+  nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    color: #1e90ff; /* azul claro no hover */
+  }
+  
+  /* Título */
+  h1 {
+    margin: 20px 0;
+    color: #1e90ff;
+  }
+  
+  /* Input e botão */
+  input {
+    padding: 8px;
+    border: 1px solid #1e90ff;
+    border-radius: 5px;
+    margin: 10px;
+    background-color: #111;
+    color: #fff;
+  }
+  
+  button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #1e90ff;
+    color: #fff;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #0074cc;
+  }
+  
+  /* Resultados */
+  #imagem img {
+    margin: 15px 0;
+    border-radius: 5px;
+  }
+  
+  #erro {
+    margin-top: 10px;
+    color: red;
+    font-weight: bold;
+  }
+  
